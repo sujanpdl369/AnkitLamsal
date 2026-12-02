@@ -1,44 +1,44 @@
 <h1 align="Center">Hello there 👋</h1>
 
-Hi, I am [Ankit Lamsal](https://ankitlamsal.com.np/), an AI enthusiast and Web developer from Nepal. I am currently CS undergrad. I build websites, design graphics and do machine learning.
+Hi, I am [Ankit Lamsal](https://sujanpdl369.github.io), an AI enthusiast and Web developer from Nepal. I am currently CS undergrad. I build websites, design graphics and do machine learning.
 I am also fond of open-source projects. I learned a lot from open source 
 
 You can Find Me in:<br><br>
-<a href="https://twitter.com/_ankit_lamsal_">
-      <img align="left" alt="Ankit lamsal's Twitter" width="20px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/twitter.svg" />
+<a href="https://sujanpdl369.github.io">
+      <img align="left" alt="Ankit lamsal's Twitter" width="20px" src="https://sujanpdl369.github.io" />
 </a>
-<a href="https://www.linkedin.com/in/ankit-lamsal-828b31165/">
-      <img align="left" alt="Ankit's LinkedIn" width="20px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg" />
+<a href="https://sujanpdl369.github.io">
+      <img align="left" alt="Ankit's LinkedIn" width="20px" src="https://sujanpdl369.github.io" />
 </a>
-![](https://visitor-badge.glitch.me/badge?page_id=ankitlamsal.visitor-badge&left_text=visitors)
+![](https://sujanpdl369.github.io)
 
 
 
 **Languages learned**
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/c/c.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
 
 
 **Tools Used**
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/scikit-learn/scikit-learn.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tensorflow/tensorflow.png"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
+<code><img height="20" src="https://sujanpdl369.github.io"></code>
 
 
 
 **My Github Stats**
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=ankitlamsal&theme=gotham&show_icons=true" alt="Ankit Lamsal's Github Stats"></p>
+<p align="center"><img src="https://sujanpdl369.github.io" alt="Ankit Lamsal's Github Stats"></p>
 <br>
 <br>
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitlamsal&layout=compact&theme=radical"></p>
+<p align="center"><img src="https://sujanpdl369.github.io"></p>
 <br>
 
 For any collaboration works, do reach me out, [email](mailto:lamsalankit@gmail.com)
